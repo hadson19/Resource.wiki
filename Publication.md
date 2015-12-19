@@ -22,3 +22,10 @@ WebResourcesDepot is a great web development blog offering new posts every day. 
 DailyJS is a great blog when it comes to JavaScript frameworks. It publishes great news articles, tips and resources on a variety of JavaScript frameworks and modules. Also their twitter account @dailyjs is worth following.
 
 ![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/4_dailyJS.png?746e61)
+
+
+## [Smashing Magazine](http://www.smashingmagazine.com/) 
+
+Smashing Magazine is another well-known news site, which cannot be overlook. With new articles every other day it offers you great resources about HTML, CSS, JavaScript-related topics.
+
+![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/5_smashing-magazine-blog-for-developers.png?746e61)

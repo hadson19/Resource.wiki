@@ -23,9 +23,15 @@ DailyJS is a great blog when it comes to JavaScript frameworks. It publishes gre
 
 ![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/4_dailyJS.png?746e61)
 
-
 ## [Smashing Magazine](http://www.smashingmagazine.com/) 
 
 Smashing Magazine is another well-known news site, which cannot be overlook. With new articles every other day it offers you great resources about HTML, CSS, JavaScript-related topics.
 
 ![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/5_smashing-magazine-blog-for-developers.png?746e61)
+
+
+## [David Walsh](http://davidwalsh.name/) 
+
+If you get yourself comfortable in the field of software development, you’ll definitely stumble upon the blog of David Walsh. You’ll find great articles about CSS, jQuery, JavaScript, PHP, MySQL and many more. Make sure to check out his web development blog.
+
+![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/6_david-walsh-blog-for-developers.png?746e61)

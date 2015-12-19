@@ -16,3 +16,9 @@ The Specky Boy blog calls itself a design magazine. Paul Andrew – the publishe
 WebResourcesDepot is a great web development blog offering new posts every day. Developers will definitely find some great content here. It’s definitely a blog to follow.
 
 ![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/3_webresources-depot.png?746e61)
+
+## [DailyJS](http://dailyjs.com/) 
+
+DailyJS is a great blog when it comes to JavaScript frameworks. It publishes great news articles, tips and resources on a variety of JavaScript frameworks and modules. Also their twitter account @dailyjs is worth following.
+
+![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/4_dailyJS.png?746e61)

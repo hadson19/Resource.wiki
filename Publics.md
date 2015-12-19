@@ -9,3 +9,10 @@ I wouldn’t call Six Revisions a classical web development blog anymore, rather
 The Specky Boy blog calls itself a design magazine. Paul Andrew – the publisher of Specky Bloy – not only focuses on design resources, but also provides useful insights on the latest web technologies. Especially for front-end developers the blog is definitely a great source for staying up-to-date.
 
 ![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/2_speckyboy.png?746e61)
+
+
+## [WebResourcesDepot](http://www.webresourcesdepot.com/) 
+
+WebResourcesDepot is a great web development blog offering new posts every day. Developers will definitely find some great content here. It’s definitely a blog to follow.
+
+![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/3_webresources-depot.png?746e61)

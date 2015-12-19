@@ -35,3 +35,24 @@ Smashing Magazine is another well-known news site, which cannot be overlook. Wit
 If you get yourself comfortable in the field of software development, you’ll definitely stumble upon the blog of David Walsh. You’ll find great articles about CSS, jQuery, JavaScript, PHP, MySQL and many more. Make sure to check out his web development blog.
 
 ![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/6_david-walsh-blog-for-developers.png?746e61)
+
+
+## [OnextraPixel](http://www.onextrapixel.com/) 
+
+I guess OXP is more a web design blog rather than a web development blog. Nevertheless, it provides some really useful articles in the field of development too. Whether it’s an article about some useful HTML5 tips or a new jQuery library. You’ll definitely get some inspiring content.
+
+![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/7_oneextrapixel-blog-for-developers.png?746e61)
+
+
+## [Stoyan’s phpied.com](http://www.phpied.com/) 
+
+A great blog worth mentioning is the personal blog from Stoyan Stefanov, who’s a Facebook engineer and the author of some really great books! It’s one of the best places to discover new articles, tools & frameworks.
+
+![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/8_stoyans-blog-for-developers.png?746e61)
+
+
+## [Coding Horror](http://blog.codinghorror.com/) 
+
+Coding Horror is a great blog resource from Jeff Atwood. It offers great insights in the developments of software engineering. You’ll get loads of great tips and resources from Jeff sharing his experiences.
+
+![Site SCREEN IMG](http://ds6br8f5qp1u2.cloudfront.net/blog/wp-content/uploads/2015/03/9_Coding-Horror-blog-for-developers.png?746e61)
